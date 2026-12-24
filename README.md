@@ -38,18 +38,19 @@
       <p align="center"><i>by Mark no Nihon Tabi</i></p>
       <p align="center">
         <a href="https://plan.marknonihontabi.com/" target="_blank">
-          <img src="https://img.shields.io/badge/Live%20Site-plan.marknonihontabi.com-2563EB?style=for-the-badge&logo=vercel&logoColor=white" alt="Live Demo" />
+          <img src="https://img.shields.io/badge/Live%20Site-plan.marknonihontabi.com-2563EB?style=for-the-badge&logo=vercel&logoColor=white" alt="Live Site" />
         </a>
       </p>
       <p>
-        An all-in-one travel planner and group expense workspace designed for traveling across Japan.
+        An all-in-one personal travel workspace and group expense manager tailored for trips across Japan.
       </p>
       <ul>
-        <li><b>👥 Group Split Bill:</b> Split hotel, flight, and transit pass costs equally or with custom shares per friend.</li>
-        <li><b>📅 Daily Itineraries & Timelines:</b> Schedule stops with times (HH:MM), costs, rail pass tags (JR Pass), and location autocomplete.</li>
-        <li><b>💳 IC Card & Cash Tracking:</b> Separate tracking for IC card expenses (local trains, buses & konbini) vs cash/credit cards with dual-currency support.</li>
-        <li><b>📊 Excel Matrix View:</b> Comprehensive matrix overview for full budget and schedule breakdown.</li>
-        <li><b>🔒 Cloud Workspace:</b> Multi-trip management with Google authentication and multi-language support.</li>
+        <li><b>📅 Daily Itineraries & Timelines:</b> Hourly schedules with stops, transit pass links (JR Pass), costs, and location autocomplete.</li>
+        <li><b>💱 Dual Currency Sync:</b> Live <code>JPY ⇄ THB</code> auto-calculations for seamless budget tracking.</li>
+        <li><b>👥 Group Split Bill:</b> Split hotel, flight, and transit pass costs equally or with custom per-person shares.</li>
+        <li><b>💳 IC Card & Cash Tracking:</b> Separate tracking for IC card (Suica/Pasmo) vs cash/credit card expenses.</li>
+        <li><b>📄 Exports & Story Cards:</b> Generate 9:16 Instagram Story cards, PDF sheets, and Excel matrix budget summaries.</li>
+        <li><b>🔒 Cloud Workspace:</b> Multi-trip management with Google OAuth (NextAuth) and multi-language support.</li>
       </ul>
       <p>
         <b>Tech:</b>
@@ -69,18 +70,18 @@
       <p align="center"><i>by Mark no Nihon Tabi</i></p>
       <p align="center">
         <a href="https://mapgen.marknonihontabi.com/" target="_blank">
-          <img src="https://img.shields.io/badge/Live%20Site-mapgen.marknonihontabi.com-EA580C?style=for-the-badge&logo=vercel&logoColor=white" alt="Live Demo" />
+          <img src="https://img.shields.io/badge/Live%20Site-mapgen.marknonihontabi.com-EA580C?style=for-the-badge&logo=vercel&logoColor=white" alt="Live Site" />
         </a>
       </p>
       <p>
         Create animated 3D map route travel videos from departure to destination for travel vlogs and route showcases.
       </p>
       <ul>
-        <li><b>🛣️ Automated Route Generator:</b> Path calculation between departure and destination with quick station presets.</li>
-        <li><b>🚅 8 Vehicle Modes + Custom Upload:</b> Shinkansen, Train, Flight, Car, Bus, Bicycle, Walk, Ferry, plus <i>custom vehicle image upload (PNG/JPG/SVG/WebP)</i>.</li>
-        <li><b>⏱️ Travel Time & Badges:</b> Accurate hour/minute inputs with quick travel time badges.</li>
+        <li><b>🛣️ 3D Route Generator:</b> Automated path calculation between departure and destination with quick station presets.</li>
+        <li><b>🚅 8 Vehicle Modes + Custom Upload:</b> Shinkansen, Train, Flight, Car, Bus, Bicycle, Walk, Ferry, plus <i>drag & drop custom vehicle image upload (PNG/JPG/SVG/WebP)</i>.</li>
+        <li><b>🎥 3D Camera & Time Badges:</b> Interactive 3D camera angles, map perspective controls, and customizable travel time badges.</li>
         <li><b>🎬 Timeline & Video Player:</b> Play/pause, reset, and smooth timeline scrubber (0.0s to duration).</li>
-        <li><b>📹 Video Export:</b> Export high-definition 16:9 YouTube videos with customizable durations (8s, 10s, 12s, 16s).</li>
+        <li><b>📹 16:9 YouTube Export:</b> High-resolution 16:9 video rendering with selectable durations (8s, 10s, 12s, 16s).</li>
       </ul>
       <p>
         <b>Tech:</b>
@@ -92,22 +93,60 @@
         <img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" alt="Vercel" />
       </p>
       <p align="center">
-        <a href="https://mapgen.marknonihontabi.com/"><b>👉 Generate Map Route Video</b></a>
+        <a href="https://mapgen.marknonihontabi.com/"><b>👉 Generate Map Route Video</b></a> •
+        <a href="https://github.com/markPoramest/map-animation-generator"><b>GitHub</b></a>
       </p>
     </td>
   </tr>
   <tr>
-    <td colspan="2" valign="top">
+    <td width="50%" valign="top">
+      <h3 align="center">🎯 Japan Travel Fan Quiz</h3>
+      <p align="center"><i>แฟนพันธุ์แท้ คนเที่ยวญี่ปุ่น • by Mark no Nihon Tabi</i></p>
+      <p align="center">
+        <a href="https://fanquiz.marknonihontabi.com/" target="_blank">
+          <img src="https://img.shields.io/badge/Live%20Site-fanquiz.marknonihontabi.com-D9381E?style=for-the-badge&logo=vercel&logoColor=white" alt="Live Site" />
+        </a>
+      </p>
+      <p>
+        An interactive Thai-language Japan travel quiz crafted in a Modern Japanese Editorial style, testing real-world travel experience and Japan trivia.
+      </p>
+      <ul>
+        <li><b>📚 60-Question Bank & Smart Randomizer:</b> Balanced 30-question runs across 6 categories (Experience, Rail & Transit, Geography, Food, Culture, Seasons) with smooth difficulty pacing.</li>
+        <li><b>🧭 Dual Scoring Engine:</b> Combines Knowledge Trivia (70%) + Travel Experience (30%) with instant travel tips and witty Thai reactions.</li>
+        <li><b>🏆 5 Collectible Traveler Tiers:</b> Unlock 5 Japanese traveler ranks with custom <i>Mark no Nihon Tabi</i> mascot illustrations.</li>
+        <li><b>📸 9:16 Story Poster Export:</b> One-click crisp <code>1080 × 1920</code> result poster ready for Instagram Stories.</li>
+      </ul>
+      <p>
+        <b>Tech:</b>
+        <img src="https://img.shields.io/badge/React_19-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React 19" />
+        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+        <img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white" alt="Vite" />
+        <img src="https://img.shields.io/badge/Tailwind_CSS_4-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white" alt="Tailwind CSS 4" />
+        <img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" alt="Vercel" />
+      </p>
+      <p align="center">
+        <a href="https://fanquiz.marknonihontabi.com/"><b>👉 Play Japan Travel Fan Quiz</b></a> •
+        <a href="https://github.com/markPoramest/japan-travel-fan-quiz"><b>GitHub</b></a>
+      </p>
+    </td>
+    <td width="50%" valign="top">
       <h3 align="center">🌐 Personal Developer Portfolio</h3>
+      <p align="center"><i>Interactive Resume & AI Assistant</i></p>
       <p align="center">
         <a href="https://markporamest.github.io/portfolio/" target="_blank">
           <img src="https://img.shields.io/badge/Live%20Site-markporamest.github.io%2Fportfolio-059669?style=for-the-badge&logo=github&logoColor=white" alt="Portfolio Site" />
         </a>
       </p>
-      <p align="center">
-        A fast, responsive, and minimalist developer portfolio highlighting career history, professional projects, technical competencies, personal passions, and downloadable CV.
+      <p>
+        A fast, responsive, and minimalist developer portfolio highlighting career history, featured applications, technical competencies, and downloadable CV.
       </p>
-      <p align="center">
+      <ul>
+        <li><b>🤖 Built-in AI Assistant:</b> Interactive <i>Mark Poramest (AI)</i> chat supporting <b>EN, ไทย, and 日本語</b> to answer questions about career, tech stack, and projects.</li>
+        <li><b>💼 Career & Project Showcase:</b> Detailed timeline of engineering roles, live project cards, skills, and personal passions.</li>
+        <li><b>📄 Instant CV Download:</b> One-click resume download with smooth Astro View Transitions.</li>
+        <li><b>🌗 Adaptive Theme:</b> Wabi-sabi light & Tokyo dark mode switching with clean typography.</li>
+      </ul>
+      <p>
         <b>Tech:</b>
         <img src="https://img.shields.io/badge/Astro-BC52EE?style=flat-square&logo=astro&logoColor=white" alt="Astro" />
         <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
@@ -115,7 +154,8 @@
         <img src="https://img.shields.io/badge/GitHub_Pages-222222?style=flat-square&logo=githubpages&logoColor=white" alt="GitHub Pages" />
       </p>
       <p align="center">
-        <a href="https://markporamest.github.io/portfolio/"><b>👉 Visit Portfolio & Download CV</b></a>
+        <a href="https://markporamest.github.io/portfolio/"><b>👉 Visit Portfolio & Download CV</b></a> •
+        <a href="https://github.com/markPoramest/portfolio"><b>GitHub</b></a>
       </p>
     </td>
   </tr>
@@ -150,6 +190,7 @@
       <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white" alt="Next.js" />
       <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
       <img src="https://img.shields.io/badge/Astro-BC52EE?style=flat-square&logo=astro&logoColor=white" alt="Astro" />
+      <img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white" alt="Vite" />
       <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white" alt="Tailwind CSS" />
       <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5" />
       <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3" />
